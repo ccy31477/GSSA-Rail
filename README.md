@@ -1,8 +1,8 @@
 # GSSA-Rail
 GSSA-Rail is a MaskDINO-based railway foreign object detection model that integrates a global perception mechanism and dual-level semantic enhancement modules, effectively improving the model’s feature representation and detection accuracy in complex scenarios.
-Getting Started with GSSA-MaskDINO
+Getting Started with GSSA-Rail
 
-This guide helps you set up the environment and dependencies to run GSSA-MaskDINO, a MaskDINO-based railway foreign object detection model with global perception and dual-level semantic enhancement.
+This guide helps you set up the environment and dependencies to run GSSA-Rail, a MaskDINO-based railway foreign object detection model with global perception and dual-level semantic enhancement.
 
 1. Environment Requirements
 Component	Version / Requirement
@@ -21,8 +21,8 @@ pycocotools	≥ 2.0
 matplotlib	≥ 3.7
 2. Install via Conda (Recommended)
 # Create a new Conda environment
-conda create -n gssa_maskdino python=3.10 -y
-conda activate gssa_maskdino
+conda create -n gssa_Rail python=3.10 -y
+conda activate gssa_Rail
 
 # Install PyTorch with CUDA
 conda install pytorch torchvision torchaudio pytorch-cuda=11.8 -c pytorch -c nvidia
